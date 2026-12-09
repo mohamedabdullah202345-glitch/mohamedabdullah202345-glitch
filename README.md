@@ -1,101 +1,90 @@
-## Hi there 👋
-# Konichiwa 👋
+<h1 align="center">Hey there! 👋 I'm Mohamed</h1>
 
-<div align="center">
-<img hight="300" width="700" alt="GIF" align="center" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/208593.gif">
-</div>
-
-</br>
-</br>
-</br>
-
-
-# About ME 💬 :
-
-### - I'm 19 years  old Machine Learning & Artificial Intelligence Enthusiast from India.
-
-<img hight="400" width="500" alt="GIF" align="right" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/1936.gif">
-
-### - Learning :
-- ✨ Data Structures & Algorithms
-- ✨ Generative Adversarial Networks
-
-### - Hobbies : 
-- ✨ Gaming Addict
-- ✨ Watching Anime
-- ✨ Reading Light Novels
-- ✨ Badminton (Neighbourhood Professional XD)
-
-</br>
-</br>
-</br>
-
-
-
-# Languages & Tools 👨‍💻 🛠:
-</br>
+<h3 align="center">Welcome to my corner of GitHub 🇪🇬</h3>
 
 <p align="center">
-
-<!-- For more icons please follow  https://github.com/MikeCodesDotNET/ColoredBadges -->
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/python.png" alt="python" width="120" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/java.png" alt="java"  width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/ai.png" alt="AI" width="90" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/bash.png" alt="bash" width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/datascience.png" alt="datascience" width="180" hight="50">
-</br>
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/google_cloud_platform.png" alt="google_cloud_platform" width="270" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/visualstudio_code.png" alt="visualstudio_code" width="240" hight="50">
-</br>
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/pc.png" alt="pc" width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/edge.png" alt="edge" width="100" hight="50">
-<img src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/playstation@3x.png" alt="playstation" width="150" hight="50">
+  <img width="700" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/208593.gif" alt="Welcome GIF">
 </p>
-</br>
-</br>
-</br>
 
+---
 
+<h2>🚀 About Me</h2>
 
-# Contact Me :
+- 🎓 First-year university student at Ain Shams University.
+- 💻 Aspiring Software Developer.
+- 🤖 Interested in Artificial Intelligence and Generative AI.
+- 📱 Exploring Flutter and cross-platform app development.
+- 🧠 Learning programming fundamentals and problem-solving.
+- 🛠️ Building personal projects and experimenting with AI-powered applications.
+- 🎯 Working towards becoming an independent and capable developer.
+
+<h2>🌱 Currently Learning</h2>
+
+- ✨ Programming Fundamentals
+- ✨ Flutter & Dart
+- ✨ Python
+- ✨ HTML, CSS & JavaScript
+- ✨ Artificial Intelligence & Generative AI
+- ✨ APIs and Backend Development
+- ✨ Git & GitHub
+- ✨ Software Architecture and Clean Code
+
+<h2 align="center">🛠️ Languages & Tools</h2>
+
+<h3 align="center">Programming & Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,flutter,react,ts" />
+</p>
+
+<h3 align="center">Tools & Platforms</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,firebase,supabase,linux" />
+</p>
+
+<p align="center">
+  <i>I'm continuously expanding my knowledge and improving my development skills.</i>
+</p>
+
+---
+
+<h2>🎮 Beyond Coding</h2>
+
+- 🎮 Gaming
+- 🎌 Watching Anime
+- 📚 Exploring new ideas and technologies
+- 🧩 Chess and problem-solving
+- 🎨 Exploring UI/UX design
+- 🌱 Working on personal development
+
+<h2>🎯 My Goals</h2>
+
+- Become a skilled and independent software developer.
+- Build real-world applications from scratch.
+- Develop a strong understanding of AI and modern technologies.
+- Improve my problem-solving and software engineering skills.
+- Create projects that people can actually use.
+- Keep learning, experimenting, and building.
+
+<h2>📫 Connect With Me</h2>
 
 <p>
- </br>
+  Feel free to explore my repositories, share ideas, or collaborate on interesting projects.
+</p>
 
-
-If you want to reach out to me about anything, be it some doubt or just to hangout and talk or want to game together just ping me 😉.
-
-<a href="mailto:ashutosh.saxena.2001@gmail.com">
- <img align="left" alt="Gmail" width="130" hight="100" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/gmail.png" />
-</a>
-<a href="https://www.linkedin.com/in/ashutosh-saxena-7b326817b/">
-  <img align="left" alt="Linkedin" width="150" hight="100" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/icons/linkedin.png" />
-</br>
-</br>
-</br>
-</a>
-
-
-
-<p align="center" >  
-  <a href="https://github.com/anuraghazra/github-readme-stats"> 
-<img  src="https://github-readme-stats.vercel.app/api?username=Xx-Ashutosh-xX&&show_icons=true&theme=radical"/>
+<p>
+  <a href="https://github.com/mohamedabdullah202345-glitch">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  </p>
+</p>
 
-*************
+---
 
-<!--
-**mohamedabdullah202345-glitch/mohamedabdullah202345-glitch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+  <i>"Learning by building. Improving by experimenting."</i>
+</h3>
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  Thanks for visiting! ⭐
+</p>
