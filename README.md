@@ -1,50 +1,39 @@
 <h1 align="center">Hey there! 👋 I'm Mohamed</h1>
 
-<h3 align="center">Welcome to my corner of GitHub 🇪🇬</h3>
+<h3 align="center">Aspiring Software Developer | AI Enthusiast 🇪🇬</h3>
 
 <p align="center">
-  <img width="700" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/208593.gif" alt="Welcome GIF">
+  <img width="850" src="./assets/profile-banner.png" alt="My Coding Workspace">
 </p>
 
 ---
 
 <h2>🚀 About Me</h2>
 
-- 🎓 First-year university student at Ain Shams University.
+- 🎓 First-year student at Ain Shams University.
 - 💻 Aspiring Software Developer.
 - 🤖 Interested in Artificial Intelligence and Generative AI.
-- 📱 Exploring Flutter and cross-platform app development.
-- 🧠 Learning programming fundamentals and problem-solving.
-- 🛠️ Building personal projects and experimenting with AI-powered applications.
-- 🎯 Working towards becoming an independent and capable developer.
+- 📱 Exploring Flutter and cross-platform development.
+- 🧠 Learning programming and problem-solving.
+- 🎯 Working towards becoming an independent developer.
 
 <h2>🌱 Currently Learning</h2>
 
-- ✨ Programming Fundamentals
-- ✨ Flutter & Dart
-- ✨ Python
-- ✨ HTML, CSS & JavaScript
-- ✨ Artificial Intelligence & Generative AI
-- ✨ APIs and Backend Development
-- ✨ Git & GitHub
-- ✨ Software Architecture and Clean Code
+- Flutter & Dart
+- Python
+- JavaScript & TypeScript
+- Artificial Intelligence & Generative AI
+- APIs & Backend Development
+- Software Development Fundamentals
 
 <h2 align="center">🛠️ Languages & Tools</h2>
 
-<h3 align="center">Programming & Development</h3>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,flutter,react,ts" />
-</p>
-
-<h3 align="center">Tools & Platforms</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,firebase,supabase,linux" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,python,dart,flutter" />
 </p>
 
 <p align="center">
-  <i>I'm continuously expanding my knowledge and improving my development skills.</i>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,supabase,firebase" />
 </p>
 
 ---
@@ -52,38 +41,42 @@
 <h2>🎮 Beyond Coding</h2>
 
 - 🎮 Gaming
-- 🎌 Watching Anime
-- 📚 Exploring new ideas and technologies
-- 🧩 Chess and problem-solving
-- 🎨 Exploring UI/UX design
-- 🌱 Working on personal development
+- 🎌 Anime
+- ♟️ Chess
+- 🎨 UI/UX Design
+- 📚 Technology and learning new things
 
 <h2>🎯 My Goals</h2>
 
-- Become a skilled and independent software developer.
-- Build real-world applications from scratch.
-- Develop a strong understanding of AI and modern technologies.
-- Improve my problem-solving and software engineering skills.
-- Create projects that people can actually use.
-- Keep learning, experimenting, and building.
+- Become a skilled software developer.
+- Build useful applications from scratch.
+- Understand AI and modern technologies.
+- Improve my problem-solving skills.
+- Keep learning and building.
 
-<h2>📫 Connect With Me</h2>
+<h2>📫 Contact Me</h2>
 
 <p>
-  Feel free to explore my repositories, share ideas, or collaborate on interesting projects.
+  Feel free to reach out, share ideas, or collaborate!
 </p>
 
 <p>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
   <a href="https://github.com/mohamedabdullah202345-glitch">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 ---
 
-<h3 align="center">
-  <i>"Learning by building. Improving by experimenting."</i>
-</h3>
+<p align="center">
+  <i>"One step at a time. Always learning, always building."</i>
+</p>
 
 <p align="center">
   Thanks for visiting! ⭐
