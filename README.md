@@ -1,57 +1,19 @@
-<div align="center">  <h1>Mohamed Abdullah</h1>
-  <h3>Aspiring Software Developer · AI & Technology Enthusiast</h3>  <p>
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=9AA9D1&center=true&vCenter=true&width=620&lines=Learning+by+Building;Exploring+AI+%26+Modern+Technologies;Turning+Ideas+into+Practical+Projects" alt="Typing introduction" />
-  </p>  <img src="./assets/ronaldo-calma.gif" alt="Profile banner" width="100%" />  <p>
-    <a href="mailto:mohamedabdullah202.345@gmail.com">Email</a>
-    &nbsp;·&nbsp;
-    <a href="https://www.linkedin.com/in/mohamedabdullah-agri/">LinkedIn</a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/mohamedabdullah202345-glitch">GitHub</a>
-  </p></div>👋 About Me
-Hi, I'm Mohamed Abdullah — a university student at Ain Shams University with a growing passion for software development, artificial intelligence, and technology.
+<h1 align="center">Mohamed Abdullah 👋</h1>
 
-I'm at the beginning of my software development journey, focused on building strong fundamentals and learning how real applications are designed and developed. I enjoy exploring new tools, understanding how things work, and turning ideas into practical experiences.
+<p align="center">   <strong>Aspiring Software Developer | AI & Technology Enthusiast</strong> </p>
 
-I believe progress comes from curiosity, consistency, and learning by doing.
-💻 What I'm Working On
-- Strengthening my programming fundamentals and problem-solving skills.
-- Learning Flutter & Dart for cross-platform app development.
-- Exploring Python, AI, and Generative AI.
-- Understanding APIs, backend concepts, and how applications work behind the scenes.
-- Improving my approach to clean code and software architecture.
-🧰 Tools & Technologies
-Languages & Web
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,python" alt="Languages and web technologies" />
-</p>
-Development Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,supabase,firebase" alt="Development tools and platforms" />
-</p>
-Currently exploring
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart" alt="Flutter and Dart" />
-</p>✨ Areas of Interest
-- Artificial Intelligence & Generative AI
-- Software and application development
-- UI/UX and digital product design
-- Problem-solving and chess
-- Gaming, anime, and technology
-🎯 My Goals
-- Build a strong foundation in software development.
-- Become an independent developer who can design, build, and explain his work.
-- Create practical applications that solve real problems.
-- Keep learning, improving, and exploring the possibilities of AI.
-📬 Let's Connect
-<div align="center">  <a href="mailto:mohamedabdullah202.345@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20touch-5865A8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohamedabdullah-agri/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-5865A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/mohamedabdullah202345-glitch">
-    <img src="https://img.shields.io/badge/GitHub-Follow-5865A8?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>  
+<p align="center">   <a href="https://git.io/typing-svg">     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=9B8CFF&center=true&vCenter=true&width=600&lines=Aspiring+Software+Developer;Turning+Ideas+Into+Applications;Learning+by+Building+%F0%9F%9A%80" alt="Typing SVG" />   </a> </p>
 
+<p align="center">   <img src="./assets/ronaldo-calma.gif" width="700" alt="Cristiano Ronaldo celebration GIF" /> </p>
 
-  <img src="https://komarev.com/ghpvc/?username=mohamedabdullah202345-glitch&style=flat&color=5865A8" alt="Profile views" /></div>
+<h2>👨‍💻 About Me</h2> <ul>   <li>🎓 First-year university student at Ain Shams University, Egypt.</li>   <li>💻 Aspiring software developer who enjoys turning ideas into useful applications.</li>   <li>🤖 Interested in Artificial Intelligence and Generative AI.</li>   <li>📱 Exploring web and cross-platform app development.</li>   <li>🧠 I learn best by building, experimenting, and improving through practice.</li> </ul>
+
+<h2>🌱 Currently Learning</h2> <ul>   <li>Flutter & Dart</li>   <li>Python</li>   <li>Programming fundamentals and problem-solving</li>   <li>Artificial Intelligence and Generative AI</li>   <li>APIs and backend development</li>   <li>Software architecture and clean code</li> </ul>
+
+<h2 align="center">🛠️ Languages & Tools</h2> <p align="center">   <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite" alt="HTML, CSS, JavaScript, TypeScript, React and Vite" /> </p> <p align="center">   <img src="https://skillicons.dev/icons?i=vscode,git,github,supabase" alt="VS Code, Git, GitHub and Supabase" /> </p> <p align="center">   <i>Always learning new things and improving my development skills.</i> </p>
+
+<h2>🎮 Beyond Coding</h2> <ul>   <li>🎮 Gaming</li>   <li>🎌 Watching anime</li>   <li>♟️ Chess and problem-solving</li>   <li>🎨 Exploring UI/UX design</li>   <li>📚 Discovering new ideas and technologies</li> </ul>
+
+<h2>🎯 My Goals</h2> <ul>   <li>Become a skilled and independent software developer.</li>   <li>Build useful applications from the ground up.</li>   <li>Develop a strong understanding of AI and modern technologies.</li>   <li>Strengthen my problem-solving and software engineering skills.</li>   <li>Keep learning, experimenting, and building.</li> </ul>
+
+<h2 align="center">📬 Let's Connect 🤝</h2> <p align="center">   Have an idea, want to talk about technology, or just say hello?   I'd be happy to hear from you! </p> <p align="center">   <a href="mailto:mohamedabdullah202.345@gmail.com">     <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mohamed" />   </a>   &nbsp;   <a href="https://www.linkedin.com/in/mohamedabdullah-agri/">     <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />   </a>   &nbsp;   <a href="https://github.com/mohamedabdullah202345-glitch">     <img src="https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Visit GitHub" />   </a> </p> <p align="center">   <i>"One step at a time. Always learning, always building."</i> </p> <p align="center">   <img src="https://komarev.com/ghpvc/?username=mohamedabdullah202345-glitch&style=flat-square&color=8b7cf6" alt="Profile views" /> </p> <p align="center">Thanks for visiting! ⭐</p>
